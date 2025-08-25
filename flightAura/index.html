@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flight Aura</title>
+    <link rel="icon" href="content/images/favicon.svg" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="content/bootstrap/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" type="text/css" href="content/css/font-family.css" />
+    <link rel="stylesheet" type="text/css" href="content/css/Icon.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="content/lib/slick/css/slick.min.css"
+    />
+    <link rel="stylesheet" href="content/lib/aos/aos.css" />
+    <link rel="stylesheet" type="text/css" href="content/css/custom.css" />
+  </head>
+  <body>
+    <section class="top-section pt-0">
+      <div class="overlay">
+      <div class="container">
+   <!-- Top Bar -->
+<div class="top-bar d-flex justify-content-between align-items-center">
+  <!-- Left side -->
+  <div>
+  Toll Number : +91-09876-54321
+  </div>
+
+  <!-- Right side -->
+  <div class="social-icons d-flex align-items-center justify-content-between">
+   
+     <img src="./content/images/insta.svg" alt="insta" width="25" height="25" class="insta-icon">
+      <img src="./content/images/facebook.svg" alt="facebook" width="25" height="25" class="facebook-icon">
+   <div class="d-flex align-items-center justify-content-between">
+     <img src="./content/images/united-states-of-america.png" alt="US Flag" width="22" height="15" class="flag-icon">
+    <select>
+      <option value="en">ENG</option>
+      <option value="es">ES</option>
+      <option value="fr">FR</option>
+      <option value="de">DE</option>
+      <option value="it">IT</option>
+      <option value="zh">ZH</option>
+      <option value="ja">JA</option>
+      <option value="ru">RU</option>
+      <option value="ar">AR</option>
+      <option value="hi">HI</option>
+    </select>
+   </div>
+    <select>
+      <option value="usd">USD</option>
+      <option value="eur">EUR</option>
+      <option value="gbp">GBP</option>
+      <option value="inr">INR</option>
+      <option value="jpy">JPY</option>
+      <option value="cny">CNY</option>
+      <option value="aud">AUD</option>
+      <option value="cad">CAD</option>
+      <option value="chf">CHF</option>
+      <option value="sgd">SGD</option>
+    </select>
+  </div>
+</div>
+</div>
+    </div>
+<div class="bgimg"></div>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="./content/images/logo blue.png" alt="logo" height="40" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Flight</a></li>
+           
+            <li class="nav-item"><a class="nav-link" href="#">Cancellation Policy
+              <img src="content/images/dropdownwhite.svg" alt="dropdown" class="">
+            </a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Flight Change 
+               <img src="content/images/dropdownwhite.svg" alt="dropdown" class=""></a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Name Change
+               <img src="content/images/dropdownwhite.svg" alt="dropdown" class="">
+            </a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Seat Change
+               <img src="content/images/dropdownwhite.svg" alt="dropdown" class="">
+            </a></li>
+        
+                 <li class="nav-item"><a class="nav-link" href="#">Pet Policy
+                  <img src="content/images/dropdownwhite.svg" alt="dropdown" class="">
+                 </a>
+                  <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Pet Booking</a></li>
+                <li><a class="dropdown-item" href="#">Rules</a></li>
+              </ul>
+                </li>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container mt-5">
+     <div class="row justify-content-center">
+      <div class="col-md-10 text-center">
+         <p class="text-white">Board a Flight with FlightAura & Fly High within the clouds</p>
+      <h1 class="display-5 text-white">Search, Compare & Book Cheap Flights on Over 500+ Airlines</h1>
+      </div>
+     </div>
+      <!-- Search Form -->
+      <div class="row g-2 justify-content-center position-relative">
+        <div class="col-md-10">
+           <ul class="nav nav-pills justify-content-center  position-absolute w-100" role="tablist">
+        <li class="nav-item d-flex justify-content-between">
+          <button class="nav-link px-md-4 active d-flex align-items-center justify-content-between" data-bs-toggle="pill">
+            <img src="content/images/flight_icon.svg" alt="flight_icon" class="me-2">
+            Flight
+          </button>
+        </li>
+        <li class="nav-item d-flex justify-content-between">
+          <button class="nav-link px-md-4 d-flex align-items-center justify-content-between" data-bs-toggle="pill">
+            <img src="content/images/airline.svg" alt="airline" class="me-2">
+            Airline Policy
+          </button>
+        </li>
+        <li class="nav-item d-flex justify-content-between">
+          <button class="nav-link px-md-4 d-flex align-items-center justify-content-between" data-bs-toggle="pill">
+            <img src="content/images/flight_deals.svg" alt="flight_deals" class="me-2">
+            Flight Deals
+          </button>
+        </li>
+      </ul>
+      <form class="search-form pt-5">
+            <div class="row justify-content-center g-3 mb-3">
+ <div class="col-5 position-relative">
+  <img src="content/images/departure.svg" alt="" class="commomclsimg">
+           <input type="text" class="form-control flyingfrom" placeholder="Flying From">
+            </div>
+            <div class="col-1 justify-content-center d-flex">
+              <div class="bg-white d-flex align-items-center px-3 rounded-circle justify-content-center">
+              <img src="content/images/home1.svg" alt="">
+            </div>
+          </div>
+          <div class="col-5 position-relative">
+            <img src="content/images/location-dot-solid.svg" alt="" class="commomclsimg">
+            <input type="text" class="form-control " placeholder="Flying To">
+          </div>
+          <div class="col-6 ">
+            <input type="date" class="form-control " placeholder="Departure">
+          </div>
+          <div class="col-6 ">
+            <input type="date" class="form-control " placeholder="Return Date">
+          </div>
+          <div class="col-4 position-relative">
+            <img src="content/images/user-solid.svg" alt="" class="commomclsimg">
+            <select class="form-control">
+              <option>Adult</option>
+              <option>1</option>
+              <option>2</option>
+            </select>
+          </div>
+          <div class="col-4 position-relative">
+            <img src="content/images/child.svg" alt="" class="commomclsimg">
+            <select class="form-control">
+              <option>Child</option>
+              <option>0</option>
+              <option>1</option>
+            </select>
+          </div>
+          <div class="col-4 position-relative">
+            <img src="content/images/class.svg" alt="" class="commomclsimg">
+            <select class="form-control classtype">
+              <option>Class</option>
+              <option>Economy</option>
+              <option>Business</option>
+            </select>
+          </div>
+        <div class="col-md-4">
+        <div class="position-absolute btmbtn">
+            <div class="row justify-content-center">
+              <div class="col-6 col-md-2">
+                 <button type="submit" class="btn btn-primary search-btn bg-primary w-100 d-flex align-items-center justify-content-center">
+                  <img src="content/images/search_flight.svg" alt="search_flight">
+                  Search Flight</button>
+              </div>
+              </div>
+              </div>
+            </form>
+          </div>
+           
+         </div>
+          </div>
+
+      <!-- Call Button -->
+      <div class="mt-4">
+        <a href="tel:8334320987" class="btn btn-primary bg-primary position-fixed">
+          <img src="content/images/phone.png" alt="phone" class="me-2">
+           (833) 432-0987
+        </a>
+      </div>
+    </div>
+</section>
+<div class="container">
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+       <h3 class="text-primary">Featured</h3>
+  <h2>Our Trendy Blogs</h2>
+  <p class="section-description">
+    Stay familiar with all the prime spots to visit in every corner of the World with our blogs.
+    Flightaura is Paradise for all travel enthusiasts.
+  </p>
+    </div>
+  </div>
+</div>
+ <!-- Carousel Start -->
+<section class="pt-0">
+  <div class="container">
+  <div class="blog-carousel">
+    
+    <!-- Blog Card 1 -->
+    <div class="blog-card">
+      <img src="./content/images/ship.png" alt="Blog 1" />
+      <div class="blog-date">September 4, 2024</div>
+      <div class="blog-title">Expedia Name Change Policy</div>
+      <p class="blog-p">Looking for a name change on Expedia flight</p>
+      <a href="#" class="btn btn-outline-primary px-3 mt-2">Read More</a>
+    </div>
+
+    <!-- Blog Card 2 -->
+    <div class="blog-card">
+      <img src="./content/images/ship.png" alt="Blog 2" />
+      <div class="blog-date">September 4, 2024</div>
+      <div class="blog-title">Expedia Name Change Policy</div>
+      <p class="blog-p">Looking for a name change on Expedia flight</p>
+      <a href="#" class="btn btn-outline-primary px-3 mt-2">Read More</a>
+    </div>
+
+    <!-- Blog Card 3 -->
+    <div class="blog-card">
+      <img src="./content/images/ship.png" alt="Blog 3" />
+      <div class="blog-date">September 4, 2024</div>
+      <div class="blog-title">Expedia Name Change Policy</div>
+      <p class="blog-p">Looking for a name change on Expedia flight</p>
+      <a href="#" class="btn btn-outline-primary px-3 mt-2">Read More</a>
+    </div>
+
+    <!-- Blog Card 4 -->
+    <div class="blog-card">
+      <img src="./content/images/ship.png" alt="Blog 4" />
+      <div class="blog-date">September 5, 2024</div>
+      <div class="blog-title">New Travel Hacks</div>
+      <p class="blog-p">Check out the best travel hacks to save money.</p>
+      <a href="#" class="btn btn-outline-primary px-3 mt-2">Read More</a>
+    </div>
+
+    <!-- Blog Card 5 -->
+    <div class="blog-card">
+      <img src="./content/images/ship.png" alt="Blog 5" />
+      <div class="blog-date">September 5, 2024</div>
+      <div class="blog-title">New Travel Hacks</div>
+      <p class="blog-p">Check out the best travel hacks to save money.</p>
+      <a href="#" class="btn btn-outline-primary px-3 mt-2">Read More</a>
+    </div>
+
+    <!-- Blog Card 6 -->
+    <div class="blog-card">
+      <img src="./content/images/ship.png" alt="Blog 6" />
+      <div class="blog-date">September 5, 2024</div>
+      <div class="blog-title">New Travel Hacks</div>
+      <p class="blog-p">Check out the best travel hacks to save money.</p>
+      <a href="#" class="btn btn-outline-primary px-3 mt-2">Read More</a>
+    </div>
+
+  </div>
+  </div>
+</section>
+<section class="flight-deals">
+    <div class="container">
+         <div class="row g-4 gx-5 mb-4">
+        <div class="col-md-6">
+           <h3 class="text-primary">Exclusive</h3>
+      <h2>Flight Deals</h2>
+      <p class="text-muted">
+        Save Upto 50% on flights to USA, Canada and Mexico for FIFA World Cup 2026.
+        Get Your Ticket to the FIFA World Cup 2026 at the Best Price!
+      </p>
+      <a href="#" class="btn btn-outline-info mb-4 bg-white">Read More</a>
+        </div>
+         <div class="col-md-6">
+          <div class="card flight-card text-white position-relative">
+            <img src="./content/images/dark.png" class="card-img" alt="dark" />
+            <div class=" d-md-flex justify-content-between  p-3 align-items-end position-absolute bottom-0 start-0 w-100" style="background: rgba(0, 0, 0, 0.5);">
+             <div class="d-flex flex-column justify-content-start mb-3">
+               <h5 class="card-title">First Class Flight</h5>
+              <p class="card-text">Call Today & get the best Flight Deal</p>
+             </div>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div> 
+<div class="row">
+        <!-- Business Class -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card flight-card text-white">
+            <img src="./content/images/mobilesee.png" class="card-img" alt="Business Class Flight" />
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <h5 class="card-title">Business Class Flight</h5>
+              <p class="card-text">Call Today & get the best Flight Deal</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Economy Class -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card flight-card text-white">
+            <img src="./content/images/girl.png" class="card-img" alt="Economy Class Flight" />
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <h5 class="card-title">Economy Class Flight</h5>
+              <p class="card-text">Call Today & get the best Flight Deal</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Premium Economy Class -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card flight-card text-white">
+            <img src="./content/images/boy.png" class="card-img" alt="Premium Economy Class" />
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <h5 class="card-title">Premium Economy Class</h5>
+              <p class="card-text">Call Today & get the best Flight Deal</p>
+              <a href="#" class="btn btn-info">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+     </div>
+      <!-- Call Button -->
+      <div class="call-button mt-5 position-fixed bottom-3 end-3">
+        <a href="tel:+18334320989" class="btn btn-info btn-lg">
+          📞 +1 833 432 0989
+        </a>
+      </div>
+    </div>
+  </section>
+  <section class="towersection">
+    <div class="container">
+  <div class="row g-5">
+    <!-- Left Image Section -->
+    <div class="col-md-6">
+      <img src="./content/images/river.png" alt="Man on Bamboo Raft" class="img-fluid w-100 h-100" style="object-fit: cover;">
+    </div>
+    <!-- Right Content Section with Background -->
+    <div class="col-md-6">
+      <h2 class="text-primary">Packages</h2>
+      <h3>Recommended Packages</h3>
+      <p>
+        Our vision of providing an easy and comfortable travel experience for explorers came to life in 2004. 
+        We started with a strong idea and, over time, have become a trusted source for millions of travelers. 
+        Our site is a one-stop shop for like-minded adventurers.
+      </p>
+     <div class="row text-info font-weight-bold mb-4 counter-section">
+  <div class="col-6 col-md-4 col-lg-6">
+    <h2 class="text-primary counter" data-target="1000">0 </h2>
+    <p>International Packages</p>
+  </div>
+  <div class="col-6 col-md-4 col-lg-6">
+     <div class="d-flex "><h2 class="text-primary counter" data-target="800">0</h2><span class="fw-bold">+</span></div>
+    <p>Flight Packages</p>
+  </div>
+  <div class="col-6 col-md-4 col-lg-6">
+     <div class="d-flex "><h2 class="text-primary counter" data-target="500">0</h2><span class="fw-bold">+</span></div>
+    <p>Domestic Packages</p>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+  </section>
+  <section>
+    <div class="container">
+     <!-- Slider Section -->
+     <div class="city-carousel slick-slider">
+  <div class="card">
+    <img src="./content/images/delhiNCR.png" class="card-img-top" alt="Delhi NCR">
+    <div class="card-body">
+      <h5 class="card-title">Delhi NCR</h5>
+      <p class="accom">12,786 accommodations</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./content/images/banglore.png" class="card-img-top" alt="Bangalore">
+    <div class="card-body">
+      <h5 class="card-title">Bangalore</h5>
+      <p class="accom">12,786 accommodations</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./content/images/mumbai.png" class="card-img-top" alt="Mumbai">
+    <div class="card-body">
+      <h5 class="card-title">Mumbai</h5>
+      <p class="accom">12,786 accommodations</p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./content/images/hyderabad.png" class="card-img-top" alt="Hyderabad">
+    <div class="card-body">
+      <h5 class="card-title">Hyderabad</h5>
+      <p class="accom">12,786 accommodations</p>
+    </div>
+  </div>
+</div>
+      </div>
+  </section>
+    <!-- Footer Section -->
+<footer class="footer-section text-white pb-0 bgftr">
+ <div class="container">
+      <div class="row mb-4">
+<div class="col-md-3">
+           <img src="./content/images/logo blue.png" class="footer-logo w-md-100" alt="footer">
+        </div>          
+        </div>      
+            <div class="row">
+        <!-- Quick Links -->
+        <div class="col-6 col-lg-3">
+          <h5 class="text-white">QUICK LINKS</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Best Flight Deals -->
+        <div class="col-6 col-lg-3">
+          <h5 class="text-white">BEST FLIGHT DEALS</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Flight Booking</a></li>
+            <li><a href="#">Hotels Booking</a></li>
+            <li><a href="#">Car Rentals</a></li>
+            <li><a href="#">Vacation Packages</a></li>
+          </ul>
+        </div>
+
+        <!-- Policy -->
+        <div class="col-6 col-lg-3">
+          <h5 class="text-white">POLICY</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages -->
+        <div class="col-6 col-lg-3">
+          <h5 class="text-white">PACKAGES</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- Bottom Bar -->
+    <div class="footer-overlay">
+     <div class="container">
+    <div class="footer-bottom text-center py-3 d-md-flex justify-content-between align-items-center">
+      <p class="mb-0 text-white">© Copyrights 2025 Flightaura | All Rights Reserved</p>
+      <p class="mb-0">
+        <a href="#" class="text-white">Disclaimer |</a> 
+        <a href="#" class="text-white">Terms & Conditions |</a> 
+        <a href="#" class="text-white">Privacy & Cookies</a>
+      </p>
+    </div>
+    </div>
+    </div>
+</footer>
+    <script src="content/js/jquery.min.js"></script>
+    <script src="content/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="content/lib/slick/js/slick.min.js"></script>
+    <script src="content/lib/aos/aos.js"></script>
+    <script src="content/js/custom.js"></script>
+  </body>
+</html>

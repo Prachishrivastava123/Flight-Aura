@@ -1,0 +1,379 @@
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+}
+
+.overlay {
+  background-color: #ffffff;
+  height: 100%;
+  width: 100%;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  color: #000;
+}
+section,
+footer {
+  padding: 60px 0;
+}
+.text-primary {
+  color: 00a8ff;
+}
+.navbar-nav .nav-item .nav-link {
+  color: #fff;
+}
+.navbar-nav .nav-item {
+  position: relative;
+}
+.navbar-nav .nav-item::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 100%;
+  background: #fff;
+}
+.navbar-nav .nav-item:last-child:after {
+  content:none;
+}
+.pet{
+  content: none;
+}
+.top-bar {
+  font-size: 14px;
+  color: #000;
+  padding: 5px 15px;
+}
+
+.search-form {
+  background-color: #ffffff45;
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+.form-control,
+.btn,
+.nav-pills .nav-link {
+  border-radius: 10px;
+  background: transparent;
+}
+.nav-pills {
+  left: 50%;
+  transform: translate(-50%, -50%);
+  top: 38px;
+  gap: 1rem;
+}
+
+.nav-pills .nav-link {
+  color: #000;
+  background: #fff;
+}
+.btn.position-fixed {
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+.form-control {
+  color: #fff;
+  width: 100%;
+}
+.form-control::placeholder {
+  color: #fff;
+}
+.nav-pills .nav-link.active {
+  background-color: #00a8ff;
+  color: #fff;
+  border: 1px solid #fff;
+}
+.btmbtn {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+}
+.btmbtn button {
+  border: 1px solid #fff;
+}
+.nav-pills .nav-link img {
+  filter: brightness(0) saturate(100%) invert(0%) sepia(10%) saturate(7462%)
+    hue-rotate(272deg) brightness(106%) contrast(94%);
+}
+.nav-pills .nav-link.active img {
+  filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%)
+    hue-rotate(180deg) brightness(106%) contrast(105%);
+}
+
+.search-btn {
+  width: 100%;
+}
+.slick-slider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.slick-slider .slick-arrow {
+  padding: 1.25rem;
+  border-radius: 50%;
+  font-size: 0;
+  border: 0;
+}
+.slick-slider .slick-prev {
+  background: url("../images/arwP.svg") no-repeat center center/contain;
+}
+.slick-slider .slick-next {
+  background: url("../images/arwR.svg") no-repeat center center/contain;
+}
+
+@media (max-width: 768px) {
+  .search-form {
+    margin-top: 15px;
+  }
+}
+.social-icons {
+  gap: 10px;
+}
+.social-icons a {
+  font-size: 1.2rem;
+  transition: color 0.2s;
+}
+
+.social-icons a:hover {
+  color: #0d6efd;
+}
+
+.flag-icon {
+  border-radius: 2px;
+}
+
+.blog-card img {
+  border-radius: 15px;
+  width: 100%;
+  height: auto;
+}
+.flight-deals {
+  background: #ecf5ff;
+}
+.blog-card {
+  padding: 10px;
+}
+
+.blog-title {
+  
+  font-size: 1.2rem;
+  color: #000000
+}
+.accom{
+  color: #9C9C9C
+}
+.blog-p{
+  color: #444444;
+}
+
+.blog-date {
+  color: #007bff;
+  margin-top: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+}
+
+.section-description {
+  color: #555;
+}
+.flight-deals .card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease-in-out;
+}
+
+.flight-deals .card:hover {
+  transform: scale(1.03);
+}
+
+.flight-deals .card-img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.flight-deals .card-img-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent 70%);
+  padding: 20px;
+}
+
+.btn-info {
+  background-color: #00c2cb;
+  border: none;
+  color: #fff;
+  max-width: 132px;
+}
+
+.btn-info:hover {
+  background-color: #00a5ad;
+}
+
+.right-section {
+  background-image: url("./");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  min-height: 100vh;
+}
+
+.card img {
+  height: 150px;
+  object-fit: cover;
+}
+.footer-overlay {
+  background-color: rgba(0, 0, 64, 0.8);
+}
+.navbar-dark {
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+.social-icons select {
+  background: transparent;
+  border: 0;
+  max-width: 60px;
+}
+.bg-white.rounded-circle {
+  width: 40px;
+  height: 40px;
+}
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: lowercase;
+}
+
+.tagline {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 5px;
+  color: #ccc;
+}
+
+.footer-section h5 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #cfd8dc;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-section ul li a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  font-size: 14px;
+}
+
+.footer-bottom a {
+  color: #a0cfff;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  margin: 10px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+}
+.card-text {
+  color: #fff;
+}
+.bgimg {
+  background: linear-gradient(258deg, #00346e24, #00346e),
+    url(../images/banner.png) no-repeat center center / cover;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+}
+.bgftr {
+  background: linear-gradient(258deg, #00346e24, #00346e),
+    url(../images/footerbackground.png) no-repeat;
+  background-size: 100% 100%;
+  position: absolute;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+}
+.commomclsimg {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 17px;
+}
+
+.commomclsimg + .form-control {
+  padding-left: 2.25rem;
+}
+.form-control:focus {
+  background: transparent;
+  box-shadow: none;
+  border: 1px solid #fff;
+  color: #fff;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+  color: #fff;
+  filter: invert(1);
+  opacity: 1;
+  cursor: pointer;
+}
+.towersection {
+  background: url(../images/tower.png) no-repeat;
+  background-size: contain;
+  background-position: bottom right;
+}
+@media (max-width: 768px) {
+  .nav-pills .nav-link {
+    font-size: 0.875rem;
+  }
+  .nav-pills .nav-link img {
+    width: 16px;
+  }
+  .nav-pills {
+    gap: 0.5rem;
+  }
+  .top-section h1 {
+    font-size: 1.5rem;
+  }
+  .top-section h1 + p {
+    font-size: 0.875rem;
+  }
+  .footer-section img{
+    width: 180px;
+  }
+}
